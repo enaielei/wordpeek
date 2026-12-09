@@ -32,10 +32,10 @@
     "test:selection": "npm run build && node scripts/verify-selection.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "5.3.0",
-    "@radix-ui/react-select": "2.4.1",
-    "@radix-ui/react-tooltip": "1.4.1",
-    "lucide-react": "1.74.0",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@radix-ui/react-select": "2.4.2",
+    "@radix-ui/react-tooltip": "1.4.2",
+    "lucide-react": "1.88.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
